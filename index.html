@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090f45">
+  <meta name="description" content="Ten little memories and a letter waiting in the snow.">
+  <title>Our Little Christmas</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+<main id="game" data-mode="home" aria-label="Our Little Christmas">
+  <div id="land" aria-hidden="true">
+    <div id="village"></div>
+    <div id="location"></div>
+    <canvas id="weather"></canvas>
+  </div>
+  <nav aria-label="Game controls">
+    <button id="home" class="pixel square" title="Title screen" aria-label="Title screen" hidden><i data-icon="home"></i></button>
+    <button id="album" class="pixel"><i data-icon="album"></i><span>Memories</span><span id="count">0/10</span></button>
+    <button id="letters" class="pixel" title="December letters" aria-label="December letters"><i data-icon="mail"></i><span>Letters</span></button>
+    <span class="spacer"></span>
+    <button id="summer" class="pixel" title="Countdown to our summer" aria-label="Countdown to our summer"><i data-icon="sun"></i><span id="summerLabel"></span><span id="summerShort"></span></button>
+    <button id="sound" class="pixel square" aria-label="Music" aria-pressed="true" title="Turn sound off (M)"><i data-icon="sound"></i></button>
+    <button id="fullscreen" class="pixel square" aria-label="Enter fullscreen" title="Enter fullscreen (F)"><i data-icon="expand"></i></button>
+  </nav>
+  <div id="titleMenu">
+    <h1><canvas id="logo" role="img" aria-label="Our Little Christmas"></canvas></h1>
+    <div class="dedication"><span class="flourish"></span><i data-icon="heart"></i><span id="dedicated"></span><i data-icon="heart"></i><span class="flourish"></span></div>
+    <button id="start" class="pixel red"><i data-icon="play"></i><span>Start Adventure</span></button>
+  </div>
+  <section id="trail" aria-label="Christmas walk" hidden>
+    <div id="destination" aria-live="polite"></div>
+    <button id="find" aria-label="Walk to the glowing photo"><span class="bob"><i data-icon="twinkle"></i><i id="pickup" data-icon="photo"></i><i data-icon="twinkle"></i></span></button>
+    <p id="how"></p>
+  </section>
+  <div id="couple">
+    <button id="hug" aria-label="Give us a hug" title="Give us a hug"></button>
+    <span id="hugText" aria-live="polite"></span>
+    <i data-icon="heart"></i>
+    <canvas width="54" height="40" id="pair"></canvas>
+  </div>
+  <canvas id="magic" aria-hidden="true"></canvas>
+  <section id="finale" hidden>
+    <h2>Merry Christmas,<br><span id="name"></span>!</h2>
+    <button id="ticket" title="Open your ice cream date ticket" aria-label="Open your ice cream date ticket"><canvas width="1000" height="364" id="coupon"></canvas></button>
+    <div class="row">
+      <button class="pixel red" id="door"><i data-icon="door"></i>Come inside</button>
+      <button class="pixel" id="reread"><i data-icon="mail"></i>Read letter</button>
+      <button class="pixel" id="replay">Play again</button>
+    </div>
+  </section>
+  <dialog id="modal" aria-labelledby="panelTitle">
+    <button id="close" aria-label="Close" class="pixel square"><i data-icon="close"></i></button>
+    <div id="panel"></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+  <noscript>This Christmas walk needs JavaScript. Please open the file in a web browser.</noscript>
+</main>
+<script src="gift.js"></script>
+<script src="art.js"></script>
+<script src="music.js"></script>
+<script src="keepsakes.js"></script>
+<script src="december.js"></script>
+<script src="cabin.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
